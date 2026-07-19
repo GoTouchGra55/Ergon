@@ -1,27 +1,9 @@
-# Ergon
+# PewRock
 
-A relatively simple but modern hobby OS developed with C++ and Assembly.
+A complete asteroids clone written in x86-64 assembly.
 
-The project is focused on learning low level systems programming while emphasizing clean code, architecture, and open source nature.
-
----
-
-## Project Goals
-
-- To learn about the internal layers of an OS.
-- To gain a deeper understanding of the computer architecture, memory management, and low level programming.
-- To write modern, clean, and mainainable code for systems programming.
-
----
-
-## Technologies
-
-- **Languages:** C++23, x86-64 Assembly
-- **Assembler:** NASM
-- **Linker:** LD
-- **Debugger:** GDB
-- **Emulator:** QEMU
-- **Compiler:** g++
+Windowing, input, and audio are handled through SDL2.
+All game logic, rendering, physics, collision detection, and memory management are implemented in assembly.
 
 ---
 
